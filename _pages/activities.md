@@ -8,6 +8,9 @@ author_profile: true
 
 <h1>Workshops and Talks</h1>
 <ul>
+<li>Talk, When Silence Speaks: Feminist AI Addressing Gender-Based Violence, <a href="https://www.kth.se/inspirelab/news-and-events/events/events/inspiretalk-when-silence-speaks-feminist-ai-addressing-gender-based-violence-1.1497635?date=2026-11-25&orgdate=2026-11-25&length=1&orglength=1" style="color:#64B2CB">InspireLab Talk</a>, KTH, Stockholm, Sweden, October 2026</li>
+
+<li>Talk, The Missing Data, <a href="https://elliit.se/news-and-events/focus-period-halmstad-2026/symposium/" style="color:#64B2CB">Focus Period Symposium on Robust AI for Science and Industry</a>, Halmstad, Sweden, September 2026</li>
 <li>Talk, Ecofeminist AI, <a href="https://datajusticelab.org/event/data-justice-2026-the-datafied-state/" style="color:#64B2CB">Data Justice Conference</a>, Cardiff University, UK, Sweden, June 2026</li>
 <li>Talk, Reimagining AI Systems to Challenge Structural Silences, <a href="https://liu.se/en/research/justtech" style="color:#64B2CB">Just?Tech</a>, Linköping
 , Sweden, May 2026</li>
@@ -92,6 +95,7 @@ author_profile: true
 <!----------------------------------------->
 <h1>Journals, Conferences and Seminars</h1>
 <ul>
+<li>Organiziation member of <a href="https://sites.google.com/view/nordichi-feministhci-workshop" style="color:#64B2CB">A Feminist Salon: Finding and Making Our Carrier Bags for Feminist HCI</a>, Workshop at NordiCHI, Åbo, Finland (2026)</li>
 <li>Co-Chair of Digital Futures <a href="https://www.digitalfutures.kth.se/event/future-digileaders-25/" style="color:#64B2CB">Future DigiLeaders</a>, Stockholm, Sweden (2025)</li>
 <li>Organiziation member, Digital Futures Focus Period on <a href="https://www.kth.se/femtech" style="color:#64B2CB">FemTech and Feminist Tech</a>, Stockholm, Sweden (2025)</li>
 <li>Organizer, <a href="https://co-liberative-computing.github.io/events/events_biasgen/" style="color:#64B2CB">Exploring Bias in Generative Models</a>, Gothenburg, Sweden (2024)</li>
@@ -101,13 +105,14 @@ author_profile: true
 <li>Co-Chair of <a href="https://www.euromlsys.eu/" style="color:#64B2CB">EuroMLSys</a>, Workshop on Machine Learning and Systems, co-located with ACM <a href="https://www.eurosys.org/" style="color:#64B2CB">EuroSys</a> (2025)</li>
 <li>Area Co-Chair of <a href="https://escholarship.org/uc/jsys" style="color:#64B2CB">JSys</a>, Journal of System Research (2022)</li>
 <li>Track Co-Chair of <a href="http://ccnc2017.ieee-ccnc.org/" style="color:#64B2CB">CCNC</a>, IEEE Consumer Communications and Networking Conference (2017)</li>
+<li>PC member of <a href="https://conf.researchr.org/home/chase-2027" style="color:#64B2CB">CHASE</a>, International Conference on Cooperative and Human Aspects of Software Engineering (2027)</li>
+<li>PC member of <a href="https://ieeecompsac.computer.org/2021/asys/" style="color:#64B2CB">COMPSAC</a>, IEEE COMPSAC Symposium on Autonomous Systems (2021-2026)</li>
 <li>PC member of <a href="https://healing-workshop.github.io/" style="color:#64B2CB">HeaLing</a>, Workshop on Linguistic Analysis for Health, co-located with <a href="https://2026.eacl.org/" style="color:#64B2CB">EACL</a> (2026)</li>
 <li>PC member of <a href="https://sites.google.com/tilburguniversity.edu/democratizationgenai-chi26" style="color:#64B2CB">Democratising AI</a>, Workshop on Democratization of Generative AI, co-located with ACM <a href="https://chi2026.acm.org/" style="color:#64B2CB">CHI</a> (2026)</li>
 <li>PC member of <a href="https://ieeecompsac.computer.org/2021/asys/" style="color:#64B2CB">ECML-PKDD</a>, European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (2025)</li>
-<li>PC member of <a href="https://watch-miniconf.github.io/" style="color:#64B2CB">WATCH</a>, Workshop on Analytics, Telemetry, and Cybersecurity for HPCC, co-located with ACM <a href="https://www.sigsac.org/ccs/CCS2025" style="color:#64B2CB">CCS</a> (2025)</li>
-<li>PC member of <a href="https://dicg-workshop.github.io/" style="color:#64B2CB">DICG</a>, Workshop on Distributed Infrastructure for Common Good, co-located with IEEE <a href="https://icdcs2025.icdcs.org/" style="color:#64B2CB">ICDCS</a> (2025)</li>
+<li>PC member of <a href="https://dicg-workshop.github.io/" style="color:#64B2CB">DICG</a>, Workshop on Distributed Infrastructure for Common Good, co-located with IEEE <a href="https://icdcs2025.icdcs.org/" style="color:#64B2CB">ICDCS</a> (2025-2026)</li>
 <li>PC member of <a href="https://dicg-workshop.github.io/" style="color:#64B2CB">DICG</a>, Workshop on Distributed Infrastructure for Common Good, co-located with ACM <a href="https://www.eurosys.org/" style="color:#64B2CB">EuroSys</a> (2022-2024)</li>
-<li>PC member of <a href="https://ieeecompsac.computer.org/2021/asys/" style="color:#64B2CB">COMPSAC</a>, IEEE COMPSAC Symposium on Autonomous Systems (2021-2025)</li>
+<li>PC member of <a href="https://watch-miniconf.github.io/" style="color:#64B2CB">WATCH</a>, Workshop on Analytics, Telemetry, and Cybersecurity for HPCC, co-located with ACM <a href="https://www.sigsac.org/ccs/CCS2025" style="color:#64B2CB">CCS</a> (2025)</li>
 <li>PC member of <a href="https://damdid2022.frccsc.ru/" style="color:#64B2CB">DAMDID</a>, International Conference on Data Analytics and Management in Data Intensive Domains (2022)</li>
 <li>PC member of <a href="https://www.euromlsys.eu/" style="color:#64B2CB">EuroMLSys</a>, Workshop on Machine Learning and Systems, co-located with <a href="https://www.eurosys.org/" style="color:#64B2CB">EuroSys</a> (2021-2024)</li>
 <li>PC member of <a href="https://sdm.lbl.gov/snta/2021/" style="color:#64B2CB">SNTA</a>, Workshop on Systems and Network Telemetry and Analytics - co-located with ACM <a href="http://www.hpdc.org" style="color:#64B2CB">HPDC</a> (2020-2022)</li>
